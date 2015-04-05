@@ -2,7 +2,7 @@ Alright, so I'm on a journey to figure out websockets!
 Specifically websockets for Blender 
 
 ##Starting 
-I decided to look around for a bit and started with this[stack overflow question](http://stackoverflow.com/questions/4101621/python-3-1-error-while-adding-a-library-in-blender): 
+I decided to look around for a bit and started with this [stack overflow question](http://stackoverflow.com/questions/4101621/python-3-1-error-while-adding-a-library-in-blender): 
 
 I got a :
 ` Traceback (most recent call last):`
