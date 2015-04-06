@@ -104,9 +104,31 @@ j1 = requests.post(
 I'm at a stopping point - I have the blender file ready to go, I'm using 
 Websocketd  for the python script  .
 
+
 https://api.imgur.com/oauth2/addclient
 
 
+## imgur and blender text
+Okay , so I made some more progress on the websockets . I created a class that will output the text to object name s: 
+I had to lookup class variables in python as a refresher
+https://docs.python.org/3/tutorial/classes.html
+And getters and setters too :
+http://stackoverflow.com/questions/598077/why-does-foo-setter-in-python-not-work-for-me
+
+Alright, now I have a method printing out to 3d text. 
+'Text.PrintLine'
+
+Now just adding in my unit tests:
+https://docs.python.org/3/library/unittest.html
+
+And… unit tests crash blender for some reason… maybe running them from the text view wasn't such a good idea… moving on 
+
+Imgur uploading: 
+
+kages/imgurpython/client.py", line 152, in make_request
+    raise ImgurClientError(response_data['data']['error'], response.status_code)
+imgurpython.helpers.error.ImgurClientError: (404) No album was found with the ID: renders
+Error: Python script fail, look in the console for now...
 
 
 
