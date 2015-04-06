@@ -131,5 +131,5 @@ imgurpython.helpers.error.ImgurClientError: (404) No album was found with the ID
 Error: Python script fail, look in the console for now...
 
 
-
+no image albums...moving on...
 
