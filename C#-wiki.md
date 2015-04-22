@@ -7,7 +7,7 @@
 
 ### an Edit state - where a large block of text is edited. ,
 
-# building the wiki 
+# Building the wiki 
 
 * first step: setup the environment
 > git init
